@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Group 6 BSIT 3-1 - Discover Philippines</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Page Loader -->
+    <div id="loader" class="loader">
+      <div class="spinner-border text-primary" role="status">
+        <span class="visually-hidden">Loading...</span>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNavbar">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">🇵🇭 Group 6 BSIT 3-1</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+              >
+                Destinations
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="#destinations"
+                    >Island Destinations</a
+                  >
+                </li>
+                <li><a class="dropdown-item" href="#">Beach Resorts</a></li>
+                <li><a class="dropdown-item" href="#">Cultural Tours</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#pricing">Pricing</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#booking">Book Now</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container h-100">
+        <div class="row h-100 align-items-center">
+          <div class="col-12 text-center text-white">
+            <h1 class="display-2 fw-bold mb-4">Piliin mo ang Pilipinas!</h1>
+            <p class="lead mb-5">
+              Experience the beauty of 7,641 islands with pristine beaches, rich
+              culture, and warm Filipino hospitality
+            </p>
+            <a href="#destinations" class="btn btn-primary btn-lg px-5 py-3"
+              >Start Exploring</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="display-4 fw-bold">Must-Visit Islands</h2>
+            <p class="lead text-muted">
+              Explore the most beautiful destinations in the Philippines
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card h-100">
+              <img src="img/boracay.jpg" class="card-img-top" alt="Boracay" />
+              <div class="card-body">
+                <h5 class="card-title">Boracay Island</h5>
+                <p class="card-text">
+                  World-famous white sand beaches, crystal clear waters, and
+                  vibrant nightlife in this tropical paradise.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="text-primary fw-bold">From ₱15,999</span>
+                  <a href="#" class="btn btn-outline-primary">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card h-100">
+              <img src="img/palawan.jpg" class="card-img-top" alt="Palawan" />
+              <div class="card-body">
+                <h5 class="card-title">Palawan Island</h5>
+                <p class="card-text">
+                  Underground rivers, limestone cliffs, and pristine lagoons
+                  make this UNESCO World Heritage site unforgettable.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="text-primary fw-bold">From ₱22,999</span>
+                  <a href="#" class="btn btn-outline-primary">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card destination-card h-100">
+              <img src="img/siargao.jpg" class="card-img-top" alt="Siargao" />
+              <div class="card-body">
+                <h5 class="card-title">Siargao Island</h5>
+                <p class="card-text">
+                  Surfing capital of the Philippines with perfect waves, coconut
+                  palm forests, and laid-back island vibes.
+                </p>
+                <div class="d-flex justify-content-between align-items-center">
+                  <span class="text-primary fw-bold">From ₱18,999</span>
+                  <a href="#" class="btn btn-outline-primary">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5 bg-light">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <h2 class="display-4 fw-bold">Island Packages</h2>
+            <p class="lead text-muted">
+              Choose your perfect Philippine island adventure
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="card pricing-card h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">Explorer</h5>
+                <div class="price mb-4">
+                  <span class="display-4 fw-bold">₱12,999</span>
+                  <span class="text-muted">/person</span>
+                </div>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>3 Days / 2
+                    Nights
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Hotel
+                    Accommodation
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Daily
+                    Breakfast
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Island Hopping
+                    Tour
+                  </li>
+                </ul>
+                <a href="#booking" class="btn btn-outline-primary w-100"
+                  >Choose Plan</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card pricing-card h-100">
+              <div class="card-header text-center">
+                <span class="badge bg-warning text-dark">Most Popular</span>
+              </div>
+              <div class="card-body text-center">
+                <h5 class="card-title">Adventurer</h5>
+                <div class="price mb-4">
+                  <span class="display-4 fw-bold">₱19,999</span>
+                  <span class="text-muted">/person</span>
+                </div>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>5 Days / 4
+                    Nights
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Premium Hotel
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>All Meals
+                    Included
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Water Sports &
+                    Diving
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Airport &
+                    Ferry Transfer
+                  </li>
+                </ul>
+                <a href="#booking" class="btn btn-primary w-100">Choose Plan</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="card pricing-card h-100">
+              <div class="card-body text-center">
+                <h5 class="card-title">Luxury</h5>
+                <div class="price mb-4">
+                  <span class="display-4 fw-bold">₱29,999</span>
+                  <span class="text-muted">/person</span>
+                </div>
+                <ul class="list-unstyled">
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>7 Days / 6
+                    Nights
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>5-Star Resort
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Gourmet Dining
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Private Island
+                    Tours
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>Spa & Wellness
+                  </li>
+                  <li class="mb-2">
+                    <i class="fas fa-check text-success me-2"></i>VIP Services
+                  </li>
+                </ul>
+                <a href="#booking" class="btn btn-outline-primary w-100"
+                  >Choose Plan</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card">
+              <div class="card-body p-5">
+                <h2 class="text-center mb-4">Book Your Island Adventure</h2>
+
+                <!-- Success/Error Messages -->
+                <div
+                  id="bookingMessage"
+                  class="alert d-none"
+                  role="alert"
+                ></div>
+
+                <form id="bookingForm">
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="firstName"
+                          placeholder="First Name"
+                          required
+                        />
+                        <label for="firstName">First Name *</label>
+                      </div>
+                      <div class="field-error" id="firstName-error">First name is required</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <input
+                          type="text"
+                          class="form-control"
+                          id="lastName"
+                          placeholder="Last Name"
+                          required
+                        />
+                        <label for="lastName">Last Name *</label>
+                      </div>
+                      <div class="field-error" id="lastName-error">Last name is required</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <input
+                          type="email"
+                          class="form-control"
+                          id="email"
+                          placeholder="Email"
+                          required
+                        />
+                        <label for="email">Email Address *</label>
+                      </div>
+                      <div class="field-error" id="email-error">Valid email is required</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <input
+                          type="tel"
+                          class="form-control"
+                          id="phone"
+                          placeholder="09117891234"
+                          pattern="09[0-9]{9}"
+                          maxlength="11"
+                          required
+                        />
+                        <label for="phone">Phone Number *</label>
+                      </div>
+                      <div class="field-error" id="phone-error">Please enter a valid Philippine mobile number (09XXXXXXXXX)</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <select class="form-select" id="destination" required>
+                          <option value="">Choose destination</option>
+                          <option value="boracay">Boracay Island</option>
+                          <option value="palawan">Palawan Island</option>
+                          <option value="siargao">Siargao Island</option>
+                        </select>
+                        <label for="destination">Destination</label>
+                      </div>
+                      <div class="field-error" id="destination-error">Please select a destination</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <select class="form-select" id="package" required>
+                          <option value="">Choose package</option>
+                          <option value="explorer">Explorer - ₱12,999</option>
+                          <option value="adventurer">
+                            Adventurer - ₱19,999
+                          </option>
+                          <option value="luxury">Luxury - ₱29,999</option>
+                        </select>
+                        <label for="package">Package</label>
+                      </div>
+                      <div class="field-error" id="package-error">Please select a package</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <input
+                          type="date"
+                          class="form-control"
+                          id="checkIn"
+                          required
+                        />
+                        <label for="checkIn">Check-in Date *</label>
+                      </div>
+                      <div class="field-error" id="checkIn-error">Please select a check-in date</div>
+                    </div>
+                    <div class="col-md-6">
+                      <div class="form-floating">
+                        <input
+                          type="number"
+                          class="form-control"
+                          id="guests"
+                          placeholder="Guests"
+                          min="1"
+                          value="1"
+                        />
+                        <label for="guests">Number of Guests</label>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-floating">
+                        <textarea
+                          class="form-control"
+                          id="message"
+                          style="height: 100px"
+                          placeholder="Special requests"
+                        ></textarea>
+                        <label for="message">Special Requests (Optional)</label>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <button
+                        type="submit"
+                        class="btn btn-primary btn-lg w-100"
+                      >
+                        Book Now
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-4 mb-4">
+            <h5 class="fw-bold mb-3">🇵🇭 Group 6 BSIT 3-1</h5>
+            <p class="text-muted">
+              BSIT 3-1 students presenting a travel website showcasing the
+              beautiful islands of the Philippines. Experience paradise,
+              culture, and adventure in one amazing archipelago.
+            </p>
+            <div class="social-icons">
+              <a href="#" class="text-white me-3"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="text-white me-3"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">Quick Links</h6>
+            <ul class="list-unstyled">
+              <li><a href="#home" class="text-muted footer-link">Home</a></li>
+              <li>
+                <a href="#destinations" class="text-muted footer-link"
+                  >Destinations</a
+                >
+              </li>
+              <li>
+                <a href="#pricing" class="text-muted footer-link">Pricing</a>
+              </li>
+              <li>
+                <a href="#booking" class="text-muted footer-link">Book Now</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">Services</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-muted footer-link">Island Hopping</a>
+              </li>
+              <li>
+                <a href="#" class="text-muted footer-link">Beach Resorts</a>
+              </li>
+              <li>
+                <a href="#" class="text-muted footer-link">Cultural Tours</a>
+              </li>
+              <li>
+                <a href="#" class="text-muted footer-link"
+                  >Diving & Snorkeling</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">Contact Info</h6>
+            <ul class="list-unstyled text-muted">
+              <li>
+                <i class="fas fa-map-marker-alt me-2"></i>Makati City,
+                Philippines
+              </li>
+              <li><i class="fas fa-phone me-2"></i>+63 912 345 6789</li>
+              <li>
+                <i class="fas fa-envelope me-2"></i>group6bsit31@gmail.com
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="my-4" />
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="text-muted mb-0">
+              &copy; 2025 Group 6 BSIT 3-1. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <a href="#" class="text-muted footer-link me-3">Privacy Policy</a>
+            <a href="#" class="text-muted footer-link">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
